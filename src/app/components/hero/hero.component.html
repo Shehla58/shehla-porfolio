@@ -1,0 +1,98 @@
+<section id="home" class="hero-section relative overflow-hidden">
+  <div class="hero-mesh pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute inset-0 grid-pattern opacity-[0.14] pointer-events-none"></div>
+  <div class="orb top-[-4rem] left-[-5rem] h-72 w-72 bg-primary/20 pointer-events-none"></div>
+
+  <div class="container-main relative z-10 flex h-full min-h-0 items-center">
+    <div class="grid w-full gap-6 sm:gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:items-center">
+      <div class="min-w-0 order-2 lg:order-1 hero-copy hero-enter">
+        <p class="hero-status" title="Available for opportunities">
+          <span class="hero-badge-dots" aria-hidden="true">
+            <span class="hero-badge-dot"></span>
+            <span class="hero-badge-dot"></span>
+            <span class="hero-badge-dot"></span>
+          </span>
+          <span class="hero-status-text">Available</span>
+        </p>
+
+        <div class="hero-headline-stack">
+          <p class="hero-greeting">Hi, I'm</p>
+          <h1 class="hero-name">{{ portfolio.name }}</h1>
+        </div>
+
+        <p class="hero-role">{{ portfolio.title }}</p>
+        <p class="hero-lead">{{ portfolio.tagline }}</p>
+        <p class="hero-meta">{{ portfolio.location }} · {{ portfolio.company.name }}</p>
+
+        <div class="hero-stats hero-stats--desktop">
+          @for (stat of heroStats; track stat.label) {
+            <div class="hero-stat">
+              <span class="hero-stat-value">{{ stat.value }}</span>
+              <span class="hero-stat-label">{{ stat.label }}</span>
+            </div>
+          }
+        </div>
+
+        <div class="hero-cta">
+          <button
+            type="button"
+            class="hero-cta-btn hero-cta-btn--primary"
+            (click)="scrollToProjects($event)"
+          >
+            <span class="hero-cta-btn__shine" aria-hidden="true"></span>
+            <span class="hero-cta-btn__label">View Projects</span>
+            <span class="hero-cta-btn__arrow" aria-hidden="true">
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M4 10h12m0 0-4-4m4 4-4 4"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </span>
+          </button>
+          <app-button
+            variant="outline"
+            size="default"
+            [href]="portfolio.whatsapp"
+            [external]="true"
+            className="hero-cta-btn hero-cta-btn--outline w-full sm:w-auto"
+          >
+            WhatsApp
+          </app-button>
+        </div>
+      </div>
+
+      <div class="order-1 lg:order-2 flex justify-center lg:justify-end w-full hero-photo-col hero-photo-enter">
+        <div class="hero-visual hero-visual--image">
+          <div class="hero-visual-frame hero-visual-frame--photo">
+            <div
+              class="hero-visual-media hero-visual-media--photo"
+              [class.hero-visual-media--fallback]="photoFailed()"
+            >
+              @if (!photoFailed()) {
+                <img
+                  class="hero-photo-img"
+                  [src]="photoUrl()"
+                  [alt]="portfolio.heroImageAlt"
+                  width="1200"
+                  height="800"
+                  decoding="async"
+                  fetchpriority="high"
+                  (load)="onPhotoLoad()"
+                  (error)="onPhotoError()"
+                />
+              } @else {
+                <div class="hero-avatar-fallback" aria-hidden="true">
+                  <div class="hero-avatar-ring">SP</div>
+                </div>
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

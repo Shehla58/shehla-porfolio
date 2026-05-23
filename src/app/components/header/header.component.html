@@ -1,0 +1,63 @@
+<header
+  class="site-header fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+  [class.site-header--scrolled]="scrolled()"
+>
+  <div class="container-main flex h-14 sm:h-16 items-center justify-between">
+    <a href="#home" class="site-logo group" (click)="scrollToHome($event)">
+      <span class="site-logo-mark">SP</span>
+      <span class="site-logo-text hidden sm:inline">Shehla.</span>
+    </a>
+
+    <nav class="hidden items-center gap-0.5 md:flex">
+      @for (link of portfolio.navLinks; track link.href) {
+        <a
+          [href]="link.href"
+          class="nav-link"
+          (click)="scrollToSection($event, link.href.slice(1))"
+        >
+          {{ link.label }}
+        </a>
+      }
+    </nav>
+
+    <a
+      href="#contact"
+      class="hidden md:inline-flex"
+      (click)="scrollToSection($event, 'contact')"
+    >
+      <app-button className="pointer-events-none" variant="default" size="default">
+        Hire Me
+      </app-button>
+    </a>
+
+    <button
+      type="button"
+      class="menu-toggle md:hidden"
+      (click)="toggleMenu()"
+      aria-label="Toggle menu"
+    >
+      @if (menuOpen()) {
+        <app-icon name="x" className="h-5 w-5" />
+      } @else {
+        <app-icon name="menu" className="h-5 w-5" />
+      }
+    </button>
+  </div>
+
+  @if (menuOpen()) {
+    <nav class="mobile-nav md:hidden">
+      @for (link of portfolio.navLinks; track link.href) {
+        <a
+          [href]="link.href"
+          class="mobile-nav-link"
+          (click)="scrollToSection($event, link.href.slice(1))"
+        >
+          {{ link.label }}
+        </a>
+      }
+      <a href="#contact" class="mt-2 block" (click)="scrollToSection($event, 'contact')">
+        <app-button className="w-full justify-center pointer-events-none">Hire Me</app-button>
+      </a>
+    </nav>
+  }
+</header>

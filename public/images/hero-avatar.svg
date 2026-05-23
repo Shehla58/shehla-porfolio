@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1630"/>
+      <stop offset="50%" style="stop-color:#12141f"/>
+      <stop offset="100%" style="stop-color:#0d1520"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9d7aff"/>
+      <stop offset="50%" style="stop-color:#22d3ee"/>
+      <stop offset="100%" style="stop-color:#9d7aff"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c4b5fd"/>
+      <stop offset="100%" style="stop-color:#67e8f9"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="480" rx="24" fill="url(#bg)"/>
+  <rect width="400" height="480" rx="24" fill="url(#grid)"/>
+  <circle cx="200" cy="175" r="88" fill="rgba(157,122,255,0.12)" stroke="url(#ring)" stroke-width="2"/>
+  <text x="200" y="195" text-anchor="middle" font-family="system-ui,sans-serif" font-size="72" font-weight="700" fill="url(#text)">SP</text>
+  <text x="200" y="320" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="rgba(255,255,255,0.85)">Shehla Parveen</text>
+  <text x="200" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="rgba(34,211,238,0.9)">Frontend Developer</text>
+  <rect x="48" y="380" width="304" height="1" fill="url(#ring)" opacity="0.4"/>
+  <text x="200" y="410" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="rgba(255,255,255,0.45)">Angular � React � .NET</text>
+</svg>
