@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none" role="img" aria-label="Woman in hijab working on laptop alone in a private room">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="800" y2="520">
+      <stop offset="0%" stop-color="#1e2438"/>
+      <stop offset="100%" stop-color="#12151f"/>
+    </linearGradient>
+    <linearGradient id="hijab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5c4d8a"/>
+      <stop offset="100%" stop-color="#3d3358"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3650"/>
+      <stop offset="100%" stop-color="#2a2640"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1729"/>
+      <stop offset="100%" stop-color="#1a2438"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="520" fill="hsl(230 35% 5%)"/>
+  <rect width="800" height="520" fill="url(#wall)" opacity="0.55"/>
+
+  <!-- Private room -->
+  <rect x="0" y="320" width="800" height="200" fill="#1a1828"/>
+  <rect x="520" y="60" width="220" height="180" rx="8" fill="#252a40" opacity="0.7"/>
+  <rect x="540" y="80" width="180" height="140" rx="4" fill="#8b9dc8" opacity="0.12"/>
+
+  <!-- Desk -->
+  <rect x="280" y="330" width="420" height="16" rx="4" fill="url(#desk)"/>
+  <rect x="300" y="346" width="16" height="120" rx="3" fill="#252238"/>
+  <rect x="664" y="346" width="16" height="120" rx="3" fill="#252238"/>
+
+  <!-- Chair -->
+  <path d="M248 346v120c0 10 8 16 18 16h12V346h-30z" fill="#252238"/>
+  <path d="M262 268c0-42 18-68 36-68s36 26 36 68v80c0 8-7 14-15 14h-42c-8 0-15-6-15-14v-80z" fill="#2f2c42"/>
+  <ellipse cx="298" cy="478" rx="40" ry="10" fill="#14121c"/>
+
+  <!-- Woman in hijab  sitting alone -->
+  <ellipse cx="310" cy="400" rx="48" ry="22" fill="#2a2640"/>
+  <path d="M268 340c2-32 20-54 40-54 8 0 15 5 20 12l-4 96c-2 16-12 26-24 26h-8c-14 0-24-12-26-28l-8-52z" fill="url(#hijab)"/>
+  <path d="M278 368c8 20 22 32 38 32 5 0 10-2 14-5l-5-62c-6 4-14 6-22 6-14 0-24-6-30-16z" fill="#4a4068"/>
+
+  <!-- Hijab / headscarf -->
+  <ellipse cx="318" cy="268" rx="38" ry="42" fill="url(#hijab)"/>
+  <path d="M282 248c-8-28 12-52 42-52 28 0 48 20 46 52-2 20-14 36-32 38-18 2-36-10-42-30-4-12-6-24-14-8z" fill="#4a3d62"/>
+  <path d="M290 230c10-22 28-34 46-32 16 2 28 16 30 36 2 14-8 26-18 30-12 4-28-4-34-20-2-6-4-12-8-6z" fill="#5c4d8a"/>
+  <path d="M278 255c-6 18 2 38 16 48 4 2 8-8 7-20-1-12-2-28-23-28z" fill="#4a3d62"/>
+
+  <!-- Face (modest, simple) -->
+  <ellipse cx="308" cy="272" rx="22" ry="26" fill="#e8c4a8"/>
+  <ellipse cx="300" cy="270" rx="3" ry="4" fill="#3d3048"/>
+  <ellipse cx="318" cy="270" rx="3" ry="4" fill="#3d3048"/>
+
+  <!-- Arms to laptop -->
+  <path d="M340 320c28 6 52 2 68-10 6-4 4-10-2-14-14-6-32 2-48 16-8 6-12 12-14 8z" fill="#e0b08a"/>
+  <ellipse cx="430" cy="328" rx="10" ry="6" fill="#f0d0b8"/>
+  <ellipse cx="458" cy="326" rx="10" ry="6" fill="#f0d0b8"/>
+
+  <!-- Laptop on desk -->
+  <rect x="400" y="308" width="200" height="12" rx="3" fill="#3d3a52"/>
+  <g transform="translate(418 200)">
+    <rect width="164" height="110" rx="8" fill="#3a3650" stroke="#5c5678" stroke-width="2"/>
+    <rect x="6" y="6" width="152" height="92" rx="5" fill="url(#screen)"/>
+    <rect x="6" y="6" width="152" height="14" rx="4" fill="#1e2438"/>
+    <circle cx="18" cy="13" r="3" fill="#ff6b6b"/>
+    <circle cx="30" cy="13" r="3" fill="#fbbf24"/>
+    <circle cx="42" cy="13" r="3" fill="#34d399"/>
+    <rect x="16" y="28" width="50" height="3" rx="1.5" fill="#a78bfa"/>
+    <rect x="16" y="36" width="80" height="2.5" rx="1.25" fill="#5eead4"/>
+    <rect x="16" y="43" width="64" height="2.5" rx="1.25" fill="#67e8f9"/>
+    <rect x="16" y="50" width="90" height="2.5" rx="1.25" fill="#5eead4" opacity="0.8"/>
+    <text x="16" y="72" font-family="ui-monospace,monospace" font-size="11" fill="#2dd4bf">&lt;/&gt;</text>
+  </g>
+
+  <!-- Plant (cozy private room) -->
+  <ellipse cx="720" cy="318" rx="28" ry="8" fill="#2a2640"/>
+  <path d="M720 310c-20 0-32-24-28-48 4-20 18-32 28-32s24 12 28 32c4 24-8 48-28 48z" fill="#3d6b4f" opacity="0.85"/>
+</svg>
