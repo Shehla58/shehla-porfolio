@@ -36,7 +36,7 @@ export const PORTFOLIO = {
   tagline: 'Polished, fast UIs with Angular, React & .NET',
   email: 'shehlap106@gmail.com',
   phone: '0308040438',
-  whatsapp: 'https://wa.me/92308040438',
+  whatsapp: 'https://wa.me/923080406438',
   githubProfile: 'https://github.com/Shehla58',
   location: 'Islamabad, Pakistan',
   experienceYears: 2,
